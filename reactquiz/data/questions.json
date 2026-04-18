@@ -1,0 +1,690 @@
+{
+  "topics": [
+    {
+      "id": 8,
+      "name": "React – Do Iniciante ao Avançado",
+      "questions": [
+        {
+          "id": 1,
+          "question": "O que é o React?",
+          "options": [
+            "Um framework full-stack para desenvolvimento backend",
+            "Uma biblioteca JavaScript para construção de interfaces de usuário",
+            "Um compilador de JavaScript moderno",
+            "Uma linguagem de programação baseada em componentes"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 2,
+          "question": "Quem desenvolveu o React?",
+          "options": [
+            "Google",
+            "Microsoft",
+            "Facebook (Meta)",
+            "Mozilla"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": 3,
+          "question": "O que é JSX?",
+          "options": [
+            "Uma linguagem de marcação usada apenas no HTML",
+            "Uma função do JavaScript para estilização inline",
+            "Uma extensão de sintaxe que permite escrever HTML dentro do JavaScript",
+            "Um tipo especial de JSON usado em React"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": 4,
+          "question": "Qual é o propósito do método ReactDOM.render()?",
+          "options": [
+            "Renderizar componentes React no servidor",
+            "Executar lógica de negócio no componente",
+            "Renderizar um componente React dentro de um elemento HTML",
+            "Conectar o React ao banco de dados"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": 5,
+          "question": "Como se cria um componente funcional em React?",
+          "options": [
+            "class MeuComponente extends Component {}",
+            "function MeuComponente() { return <div>Olá</div>; }",
+            "React.createComponent('MeuComponente')",
+            "component MeuComponente() = <div>Olá</div>"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 6,
+          "question": "Qual hook é usado para gerenciar o estado em componentes funcionais?",
+          "options": [
+            "useData()",
+            "useState()",
+            "useEffect()",
+            "useRef()"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 7,
+          "question": "Qual é a estrutura básica de um componente React com estado?",
+          "options": [
+            "const [valor, setValor] = useState(0);",
+            "let valor = 0;",
+            "useState(valor = 0);",
+            "this.setState({ valor: 0 });"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 8,
+          "question": "Qual hook permite executar efeitos colaterais em componentes?",
+          "options": [
+            "useEffect()",
+            "useState()",
+            "useCallback()",
+            "useMemo()"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 9,
+          "question": "Como passar dados de um componente pai para um componente filho?",
+          "options": [
+            "Usando o hook useState",
+            "Usando props",
+            "Usando o hook useContext",
+            "Usando Redux"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 10,
+          "question": "O que é o Virtual DOM no React?",
+          "options": [
+            "Um banco de dados relacional interno do React",
+            "Uma cópia leve do DOM real mantida em memória",
+            "Uma versão compilada do JSX",
+            "Um sistema de roteamento do React"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+{
+  "questions": [
+    {
+      "id": 11,
+      "question": "Qual é o propósito do hook useEffect no React?",
+      "options": [
+        "Controlar eventos de formulário",
+        "Executar efeitos colaterais em componentes, como chamadas de API",
+        "Gerenciar valores booleanos",
+        "Criar roteamento dinâmico entre páginas"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "Qual dependência deve estar presente para que o useEffect seja executado apenas uma vez após o primeiro render?",
+      "options": [
+        "[] (array vazio)",
+        "[true]",
+        "['once']",
+        "null"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "question": "O que acontece quando um componente React é re-renderizado?",
+      "options": [
+        "O DOM inteiro é recarregado",
+        "Apenas os elementos alterados no Virtual DOM são atualizados no DOM real",
+        "Todos os hooks são removidos",
+        "A aplicação reinicia"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 14,
+      "question": "Qual a principal diferença entre props e state em React?",
+      "options": [
+        "State é imutável, props não",
+        "Props são usadas para dados internos, state para dados externos",
+        "Props vêm do componente pai; state é gerenciado dentro do componente",
+        "State é usado para roteamento e props para contexto"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "question": "Para que serve o hook useContext?",
+      "options": [
+        "Gerenciar formulários com validação",
+        "Acessar valores globais sem passar props manualmente por muitos níveis",
+        "Controlar a navegação entre rotas",
+        "Fazer chamadas HTTP com contexto"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 16,
+      "question": "Como você evita re-renderizações desnecessárias em componentes filhos?",
+      "options": [
+        "Usando React.memo",
+        "Usando useEffect sem dependências",
+        "Usando apenas componentes de classe",
+        "Chamando setState diretamente"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "question": "Qual hook é ideal para memorizar valores pesados computacionalmente?",
+      "options": [
+        "useRef",
+        "useEffect",
+        "useMemo",
+        "useCallback"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 18,
+      "question": "Qual hook é usado para memorizar funções?",
+      "options": [
+        "useMemo",
+        "useCallback",
+        "useEffect",
+        "useReducer"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "question": "O que o hook useRef permite fazer?",
+      "options": [
+        "Acessar diretamente um valor DOM ou manter um valor persistente entre renderizações sem causar re-render",
+        "Substituir o useState com melhor performance",
+        "Controlar atualizações em múltiplos componentes",
+        "Criar animações personalizadas em CSS"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 20,
+      "question": "Como você implementa navegação entre páginas em React (SPA)?",
+      "options": [
+        "Com HTML puro e reloads",
+        "Usando o módulo fs do Node",
+        "Usando a biblioteca React Router",
+        "Utilizando o Virtual DOM diretamente"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+},
+{
+  "questions": [
+    {
+      "id": 21,
+      "question": "Quando usar o hook useReducer em vez de useState?",
+      "options": [
+        "Quando há apenas um campo de texto para armazenar",
+        "Quando o estado é complexo ou depende de múltiplas ações",
+        "Quando se deseja acessar o DOM",
+        "Quando se deseja aplicar estilos condicionais"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 22,
+      "question": "Qual é a estrutura básica de uso do useReducer?",
+      "options": [
+        "[valor, setValor] = useReducer();",
+        "const valor = useReducer();",
+        "const [state, dispatch] = useReducer(reducer, initialState);",
+        "useReducer(state => dispatch(state))"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 23,
+      "question": "Como combinar Context API com useReducer?",
+      "options": [
+        "Não é possível combiná-los",
+        "Utilizando Context para fornecer o estado e dispatch do useReducer globalmente",
+        "Usando Context para escutar reducers",
+        "Convertendo o reducer para um componente"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 24,
+      "question": "O que é React.lazy?",
+      "options": [
+        "Um hook para animações automáticas",
+        "Uma função para criar componentes que carregam dinamicamente",
+        "Um método para limpar efeitos colaterais",
+        "Uma extensão do Virtual DOM para testes"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 25,
+      "question": "Para que serve o componente <Suspense> em React?",
+      "options": [
+        "Controlar transições entre rotas",
+        "Suspender um componente em erro",
+        "Renderizar fallback enquanto um componente carregado por React.lazy é carregado",
+        "Evitar que o estado seja atualizado durante o carregamento"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 26,
+      "question": "O que é Server Components em React?",
+      "options": [
+        "Componentes que rodam exclusivamente no cliente",
+        "Componentes que podem ser renderizados no servidor sem enviar todo o JavaScript ao cliente",
+        "Uma biblioteca externa do React",
+        "Uma API para conectar React ao banco de dados"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "question": "Qual biblioteca é mais comum para testes de componentes React?",
+      "options": [
+        "Mocha",
+        "React Testing Library",
+        "Jasmine",
+        "Sinon"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 28,
+      "question": "Qual é a principal filosofia da React Testing Library?",
+      "options": [
+        "Testar implementações específicas dos componentes",
+        "Simular o uso real do usuário, testando comportamentos visíveis",
+        "Testar apenas hooks",
+        "Fazer testes de snapshot"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 29,
+      "question": "O que é Redux?",
+      "options": [
+        "Um sistema de rotas do React",
+        "Um hook para manipular DOM",
+        "Um gerenciador de estado global baseado em fluxo unidirecional de dados",
+        "Um compilador JSX"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 30,
+      "question": "Qual é a função do `dispatch` no Redux?",
+      "options": [
+        "Selecionar um componente",
+        "Aplicar uma ação ao reducer para modificar o estado",
+        "Retornar os dados do banco de dados",
+        "Atualizar a interface com dados do servidor"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+},
+{
+  "questions": [
+    {
+      "id": 31,
+      "question": "O que é Redux Toolkit?",
+      "options": [
+        "Uma alternativa ao Redux",
+        "Uma ferramenta para depuração de componentes React",
+        "Uma forma padronizada e simplificada de configurar Redux",
+        "Uma biblioteca de roteamento para React"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "question": "Para que serve o middleware Redux Thunk?",
+      "options": [
+        "Para persistir o estado em localStorage",
+        "Para fazer chamadas assíncronas dentro de ações Redux",
+        "Para conectar Redux ao React Router",
+        "Para fazer logging de ações"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 33,
+      "question": "O que são High Order Components (HOC) no React?",
+      "options": [
+        "Componentes com CSS de alto contraste",
+        "Funções que recebem um componente e retornam um novo componente com funcionalidades adicionais",
+        "Hooks que encapsulam lógica de efeitos colaterais",
+        "Objetos JSON que definem rotas"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 34,
+      "question": "O que é o padrão Render Props?",
+      "options": [
+        "Uma técnica onde o componente renderiza outro componente com base em props específicas",
+        "Uma forma de renderizar listas usando props",
+        "Uma técnica para criar múltiplos reducers em React",
+        "Uma maneira de evitar props drilling"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 35,
+      "question": "O que é o padrão Compound Components?",
+      "options": [
+        "Um padrão onde múltiplos componentes compartilham estado por meio do contexto do pai",
+        "Uma técnica para criar componentes com múltiplos arquivos CSS",
+        "Uma abordagem para criar componentes não reutilizáveis",
+        "Uma biblioteca externa do React"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 36,
+      "question": "Quando se deve usar React.memo?",
+      "options": [
+        "Sempre que o componente usar props",
+        "Para evitar re-renderizações de componentes que não mudam frequentemente",
+        "Quando o componente usa useEffect",
+        "Quando se quer usar Redux"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 37,
+      "question": "Qual a diferença entre useMemo e useCallback?",
+      "options": [
+        "useMemo memoriza funções e useCallback memoriza valores",
+        "Ambos são usados apenas com Redux",
+        "useMemo memoriza valores e useCallback memoriza funções",
+        "Não há diferença entre eles"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 38,
+      "question": "O que o React Developer Tools permite fazer?",
+      "options": [
+        "Inspecionar a árvore de componentes, estados e props em tempo real",
+        "Criar automaticamente novos componentes",
+        "Renderizar o Virtual DOM como HTML",
+        "Converter Redux em Context API"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "question": "Qual é uma boa prática ao organizar projetos React escaláveis?",
+      "options": [
+        "Colocar todos os componentes em um único arquivo",
+        "Separar responsabilidades por funcionalidades/domínios e usar pastas para components, hooks, services etc.",
+        "Evitar dividir o projeto em muitos arquivos",
+        "Manter lógica de estado misturada com renderização"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 40,
+      "question": "O que é o 'props drilling' e como evitá-lo?",
+      "options": [
+        "Passar props desnecessárias entre componentes – pode ser evitado com Context API ou Redux",
+        "Usar estilos CSS como props – evite com Styled Components",
+        "É um tipo de erro ao passar props",
+        "Evite passando todas as props com spread operator {...props}"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+},
+{
+  "questions": [
+    {
+      "id": 41,
+      "question": "O que é Server Side Rendering (SSR) em React?",
+      "options": [
+        "Renderização feita no lado do cliente usando o Virtual DOM",
+        "Renderização feita no servidor antes de enviar HTML para o navegador",
+        "Renderização de APIs RESTful com Express",
+        "Um método de criar rotas privadas"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 42,
+      "question": "Qual framework React é mais usado para SSR?",
+      "options": [
+        "React Native",
+        "Remix",
+        "Next.js",
+        "Redux SSR"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 43,
+      "question": "Como o Next.js lida com páginas dinâmicas?",
+      "options": [
+        "Usa useState para criar rotas",
+        "Gera rotas automaticamente com base no sistema de arquivos",
+        "Cria rotas manualmente no App.js",
+        "Utiliza apenas rotas client-side"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 44,
+      "question": "Para que serve o atributo `aria-label` em React?",
+      "options": [
+        "Aplicar estilos personalizados",
+        "Facilitar a navegação entre páginas",
+        "Melhorar a acessibilidade, descrevendo o propósito de um elemento",
+        "Adicionar links rápidos à aplicação"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 45,
+      "question": "Qual biblioteca é mais usada para manipulação de formulários em React?",
+      "options": [
+        "Redux",
+        "React Hook Form",
+        "React Router",
+        "React Validator"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 46,
+      "question": "Como React Hook Form melhora a performance de formulários?",
+      "options": [
+        "Evita re-renderizações desnecessárias controlando campos de forma isolada",
+        "Usa o Redux para processar todos os inputs",
+        "Bloqueia a atualização do DOM",
+        "Executa validações apenas no servidor"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Qual biblioteca pode ser integrada com React Hook Form para validação schema-based?",
+      "options": [
+        "Zod",
+        "Yup",
+        "Joi",
+        "Todas as anteriores"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 48,
+      "question": "Qual biblioteca é amplamente utilizada para animações em React?",
+      "options": [
+        "Animate.css",
+        "Framer Motion",
+        "GSAP",
+        "React Animate"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "question": "Como implementar internacionalização (i18n) em aplicações React?",
+      "options": [
+        "Usando uma API externa do navegador",
+        "Traduzindo manualmente com arquivos .txt",
+        "Utilizando bibliotecas como i18next",
+        "Utilizando context API com useEffect"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 50,
+      "question": "Qual é a melhor prática para lidar com textos traduzíveis na interface?",
+      "options": [
+        "Escrever textos diretamente no JSX",
+        "Usar useContext para cada string",
+        "Criar componentes duplicados por idioma",
+        "Armazenar textos em arquivos separados e acessá-los por chaves de tradução"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+},
+{
+  "questions": [
+    {
+      "id": 51,
+      "question": "O que é React Native?",
+      "options": [
+        "Uma extensão do React para construir interfaces web responsivas",
+        "Uma biblioteca para adicionar animações em React",
+        "Um framework baseado em React para desenvolver aplicativos mobile nativos",
+        "Uma API do navegador para uso offline"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 52,
+      "question": "Quais plataformas podem ser alvo de um projeto React Native?",
+      "options": [
+        "Somente Android",
+        "Somente iOS",
+        "Android e iOS",
+        "Apenas navegadores modernos"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 53,
+      "question": "Qual componente é usado no React Native para substituir a <div> do HTML?",
+      "options": [
+        "Box",
+        "Container",
+        "View",
+        "Wrapper"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 54,
+      "question": "Como inserir texto visível em React Native?",
+      "options": [
+        "<Text>Conteúdo</Text>",
+        "<Paragraph>Conteúdo</Paragraph>",
+        "<P>Conteúdo</P>",
+        "<Span>Conteúdo</Span>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 55,
+      "question": "Como é feita a estilização em React Native?",
+      "options": [
+        "Com arquivos .css importados",
+        "Com a propriedade style recebendo objetos JavaScript",
+        "Com styled-components obrigatoriamente",
+        "Apenas inline com className"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 56,
+      "question": "Qual biblioteca permite navegação entre telas em React Native?",
+      "options": [
+        "React Native Pages",
+        "React Router",
+        "React Native Navigation ou React Navigation",
+        "useNavigate"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 57,
+      "question": "Qual comando inicializa um novo projeto React Native com Expo?",
+      "options": [
+        "npx react-native init myApp",
+        "expo start myApp",
+        "npx create-react-native-app myApp",
+        "npx create-expo-app myApp"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 58,
+      "question": "O que é o Expo no contexto do React Native?",
+      "options": [
+        "Uma IDE para programar em React",
+        "Uma ferramenta que facilita o desenvolvimento e testes de apps React Native",
+        "Um sistema de backend para React",
+        "Uma alternativa ao npm"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 59,
+      "question": "Como acessar funcionalidades nativas (como câmera, localização) com Expo?",
+      "options": [
+        "Com fetch()",
+        "Com APIs externas via REST",
+        "Usando os pacotes da biblioteca expo (ex: expo-camera)",
+        "Apenas com Android Studio"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 60,
+      "question": "Qual o principal desafio de performance ao usar React Native?",
+      "options": [
+        "Baixa compatibilidade com React",
+        "Dependência de renderizações nativas e bridge JS-to-native",
+        "Uso excessivo de CSS",
+        "Incompatibilidade com o React Router"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
+  ]
+}
